@@ -1,0 +1,5 @@
+.git
+.gitignore
+.env
+nginx-conf/*.key
+nginx-conf/*.crt
